@@ -44,6 +44,7 @@ Hi there! 👋 I'm a 35 year old network/system administrator, macOS user, Linux
 
 #### 👤 My recent followers
 
+- [`@aliouayasser12-ctrl`](https://github.com/aliouayasser12-ctrl)
 - [`@jatavnakash888-pixel`](https://github.com/jatavnakash888-pixel)
 - [`@ayeshagillani460-bot`](https://github.com/ayeshagillani460-bot)
 - [`@PedroMartinezag`](https://github.com/PedroMartinezag)
@@ -53,7 +54,6 @@ Hi there! 👋 I'm a 35 year old network/system administrator, macOS user, Linux
 - [`@andhalemaya50-a11y`](https://github.com/andhalemaya50-a11y)
 - [`@advkavitachendakegotam-bot`](https://github.com/advkavitachendakegotam-bot)
 - [`@alimuddinc8-hash`](https://github.com/alimuddinc8-hash)
-- [`@rushijajimogga414-max`](https://github.com/rushijajimogga414-max)
 
 ---
 
