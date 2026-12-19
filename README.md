@@ -44,6 +44,7 @@ Hi there! 👋 I'm a 35 year old network/system administrator, macOS user, Linux
 
 #### 👤 My recent followers
 
+- [`@projectx667`](https://github.com/projectx667)
 - [`@MichaelChuacv`](https://github.com/MichaelChuacv)
 - [`@sb3643138-coder`](https://github.com/sb3643138-coder)
 - [`@rekhavirase-stack`](https://github.com/rekhavirase-stack)
@@ -53,7 +54,6 @@ Hi there! 👋 I'm a 35 year old network/system administrator, macOS user, Linux
 - [`@jatavnakash888-pixel`](https://github.com/jatavnakash888-pixel)
 - [`@ayeshagillani460-bot`](https://github.com/ayeshagillani460-bot)
 - [`@PedroMartinezag`](https://github.com/PedroMartinezag)
-- [`@k4090793-lang`](https://github.com/k4090793-lang)
 
 ---
 
